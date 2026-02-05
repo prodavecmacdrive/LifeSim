@@ -1,9 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <title>Three.js Playable Template</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Playable Ad</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 100%; height: 100%; overflow: hidden; touch-action: none; -webkit-tap-highlight-color: transparent; }
+      body { background: #000; }
+    </style>
   </head>
   <body>
+    <div id="loading-overlay" aria-hidden="false">
+      <div id="loading-bg" role="img" aria-label="loading background"></div>
+      <div id="loading-container">
+        <div id="loading-title">Loading...</div>
+        <div id="loading-status">Starting...</div>
+      </div>
+    </div>
   </body>
 </html>
